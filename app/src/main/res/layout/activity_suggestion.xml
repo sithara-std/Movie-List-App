@@ -1,0 +1,54 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center"
+    android:background="#141A23"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="400dp">
+
+        <ImageButton
+            android:id="@+id/playTrailerButton"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/purple_circle"
+            android:src="@drawable/ic_play"
+            app:tint="@android:color/white" />
+    </FrameLayout>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="16dp">
+
+        <ImageButton
+            android:id="@+id/btnWatchlist"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:src="@drawable/ic_watchlist"
+            android:background="@null"/>
+
+        <ImageButton
+            android:id="@+id/btnShare"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:src="@drawable/ic_share"
+            android:background="@null"
+            android:layout_marginStart="16dp"/>
+    </LinearLayout>
+    <!-- 🧭 Bottom Navigation -->
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottomNavigationView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#1E293B"
+        app:itemIconTint="@color/white"
+        app:itemTextColor="@color/white"
+        app:menu="@menu/bottom_nav_menu" />
+
+</LinearLayout>

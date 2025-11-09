@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0F1720"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- 🎞 Poster Preview -->
+        <ImageView
+            android:id="@+id/imgPoster"
+            android:layout_width="match_parent"
+            android:layout_height="220dp"
+            android:layout_gravity="center"
+            android:scaleType="centerCrop"
+            android:src="@drawable/sample_poster"
+            android:contentDescription="Poster"
+            android:background="#1E293B"
+            android:padding="8dp" />
+
+        <!-- 📷 Select Poster Button -->
+        <Button
+            android:id="@+id/btnSelectImage"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Select Poster"
+            android:layout_gravity="center"
+            android:layout_marginTop="10dp" />
+
+        <!-- 🎬 Movie Name -->
+        <EditText
+            android:id="@+id/etTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Movie Name"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#A0AEC0"
+            android:backgroundTint="#475569"
+            android:layout_marginTop="12dp" />
+
+        <!-- 📅 Release Date -->
+        <EditText
+            android:id="@+id/etRelease"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Release Date"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#A0AEC0"
+            android:backgroundTint="#475569"
+            android:layout_marginTop="8dp" />
+
+        <!-- ⏱ Duration -->
+        <EditText
+            android:id="@+id/etDuration"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Duration (mins)"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#A0AEC0"
+            android:backgroundTint="#475569"
+            android:layout_marginTop="8dp" />
+
+        <!-- 🏷 Category -->
+        <Spinner
+            android:id="@+id/spinnerCategory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:background="#334155" />
+
+        <!-- ⭐ Rating -->
+        <RatingBar
+            android:id="@+id/ratingBar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:numStars="5"
+            android:stepSize="1"
+            android:layout_gravity="center"
+            android:layout_marginTop="12dp" />
+
+        <!-- 💾 Save Button -->
+        <Button
+            android:id="@+id/btnSave"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Save"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="#2563EB"
+            android:textColor="#FFFFFF" />
+
+        <!-- 🔙 Back Button -->
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Back"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="#475569"
+            android:textColor="#FFFFFF" />
+
+    </LinearLayout>
+</ScrollView>

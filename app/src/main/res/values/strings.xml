@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">Movie List App</string>
+
+    <style name="Toolbar.Title.White" parent="TextAppearance.Widget.AppCompat.Toolbar.Title">
+        <item name="android:textColor">@android:color/white</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- Splash Screen Theme -->
+    <style name="SplashTheme" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:background">@color/purple_500</item>
+    </style>
+
+    <!-- Main App Theme -->
+    <style name="Theme.MovieListApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your theme colors -->
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimaryContainer">@color/purple_700</item>
+        <item name="colorSecondary">@color/teal_200</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorOnSecondary">@color/black</item>
+    </style>
+
+    <string name="label_minutes">%1$s mins</string>
+    <string name="delete_permanent">Delete Permanently</string>
+    <string name="delete">Delete</string>
+    <string name="restore">Restore</string>
+    <string name="movie_poster">Movie Poster</string>
+    <string name="favorite_icon">Favorite Icon</string>
+    <string name="trending_movies">Trending Movies</string>
+
+</resources>
